@@ -867,5 +867,27 @@
     "currency": "COP",
     "availability": "available",
     "verifiedBy": "structured-data"
+  },
+  {
+    "laptopId": "asus-vivobook-16-m1607ka",
+    "configurationId": "M1607KA-MB150W",
+    "retailerId": "pronetsys",
+    "productUrl": "https://store.pronetsys.com.co/producto/asus-vivobook-16",
+    "price": 3227280,
+    "observedAt": "2026-12-01T04:48:16.525Z",
+    "currency": "COP",
+    "availability": "available",
+    "verifiedBy": "structured-data"
+  },
+  {
+    "laptopId": "asus-vivobook-16-x1607ca",
+    "configurationId": "X1607CA-MB110W",
+    "retailerId": "pronetsys",
+    "productUrl": "https://store.pronetsys.com.co/producto/asus-vivobook",
+    "price": 3360560,
+    "observedAt": "2026-12-01T04:48:18.637Z",
+    "currency": "COP",
+    "availability": "available",
+    "verifiedBy": "structured-data"
   }
 ]
